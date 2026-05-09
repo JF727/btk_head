@@ -1,5 +1,6 @@
 from setuptools import find_packages, setup
 
+
 package_name = 'btk_head'
 
 setup(
@@ -25,6 +26,7 @@ setup(
     entry_points={
         'console_scripts': [
             'object_detector_executable = btk_head.object_detector_node:main', 
+            'sound_detector_executable = btk_head.sound_detector_node:main',
         ],
     },
 )
